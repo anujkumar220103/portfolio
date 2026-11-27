@@ -14,15 +14,23 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     title: 'Backend',
-    skills: ['Node.js', 'Express.js', 'REST APIs', 'Prisma', 'Flask'],
+    skills: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'Prisma', 'Flask'],
   },
   {
     title: 'Database',
-    skills: ['MySQL','PostgreSQL'],
+    skills: ['MySQL', 'PostgreSQL', 'Qdrant'],
   },
   {
-    title: 'Tools',
-    skills: ['Git', 'GitHub', 'Docker', 'Vercel', 'Railway'],
+    title: 'AI & Search',
+    skills: ['LangChain', 'RAG', 'Jina AI', 'Gemini', 'Groq', 'OpenRouter'],
+  },
+  {
+    title: 'Security & APIs',
+    skills: ['JWT', 'Argon2id', 'CSRF Protection', 'Web Speech API'],
+  },
+  {
+    title: 'Tools & Deployment',
+    skills: ['Git', 'GitHub', 'Docker', 'Cloudinary', 'Vercel', 'Render', 'Railway'],
   },
   {
     title: 'Cloud & ML',

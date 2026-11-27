@@ -13,6 +13,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'ROBIN AI',
+    subtitle: 'Retrieval-Oriented Bot for Intelligent Navigation',
+    description: 'A multi-tenant AI-powered knowledge assistant that uses Retrieval-Augmented Generation (RAG) to answer questions from company-specific documents with source citations.',
+    role: 'Full Stack Developer — built document processing and semantic search, integrated multiple LLM providers, and developed an embeddable chatbot with secure tenant isolation.',
+    technologies: ['Python', 'FastAPI', 'React', 'Tailwind CSS', 'LangChain', 'RAG', 'Jina AI', 'Qdrant', 'PostgreSQL', 'Cloudinary', 'Web Speech API', 'JWT', 'Argon2id'],
+    features: [
+      'Context-aware answers from company documents with source citations',
+      'Document processing and semantic search using Jina AI embeddings and Qdrant',
+      'Multi-provider LLM integration with Gemini, Groq, and OpenRouter',
+      'Embeddable chatbot with Speech-to-Text and Text-to-Speech',
+      'Domain-based access control and secure tenant isolation',
+      'JWT authentication, Argon2id password hashing, and CSRF protection',
+    ],
+    challenges: [
+      'Maintained tenant isolation across document retrieval and chatbot access',
+      'Integrated multiple LLM providers with a consistent RAG workflow',
+    ],
+    github: 'https://github.com/anujkumar220103/ROBIN',
+    live: 'https://robinai2201.vercel.app',
+    featured: true,
+  },
+  {
     title: 'Job Application Tracker',
     subtitle: 'Full-stack platform with Chrome extension',
     description: 'A comprehensive job application management system that streamlines the job search process. Features secure authentication, full CRUD operations, and a Chrome Extension (MV3) that automatically extracts job details from LinkedIn, InternShala, and Unstop — saving them directly to the tracker.',
@@ -32,7 +54,7 @@ export const projects: Project[] = [
     ],
     github: 'https://github.com/anujkumar220103',
     live: 'https://job-application-tracker-five-nu.vercel.app/',
-    featured: true,
+    featured: false,
   },
   {
     title: 'Instagram Fake Profile Detection',

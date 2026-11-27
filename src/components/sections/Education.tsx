@@ -67,7 +67,18 @@ export default function Education() {
             <div className="space-y-3">
               {certificates.map((cert, index) => (
                 <div key={index} className="flex items-baseline justify-between gap-4">
-                  <p className="text-sm text-text">{cert.title}</p>
+                  {cert.link ? (
+                    <a
+                      href={cert.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-primary hover:underline"
+                    >
+                      {cert.title}
+                    </a>
+                  ) : (
+                    <p className="text-sm text-text">{cert.title}</p>
+                  )}
                   <p className="text-xs text-muted whitespace-nowrap">{cert.issuer}</p>
                 </div>
               ))}
